@@ -26,6 +26,7 @@ body {
   color: var(--text-main);
   font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   line-height: 1.6;
+  overflow-x: hidden;
 }
 
 .container {
@@ -38,7 +39,7 @@ body {
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(6, 11, 20, 0.88);
+  background: rgba(6, 11, 20, 0.94);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--border);
 }
@@ -47,16 +48,20 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  min-height: 68px;
-  gap: 16px;
+  min-height: 64px;
+  padding: 10px 0;
+  gap: 14px;
+  flex-wrap: wrap;
 }
 
 .brand {
   color: var(--text-main);
   text-decoration: none;
   font-weight: 800;
-  letter-spacing: 0.05em;
-  font-size: 1rem;
+  letter-spacing: 0.04em;
+  font-size: 0.98rem;
+  line-height: 1.15;
+  white-space: nowrap;
 }
 
 .brand span {
@@ -66,14 +71,15 @@ body {
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 14px 18px;
   flex-wrap: wrap;
 }
 
 .nav-links a {
   color: var(--text-muted);
   text-decoration: none;
-  font-size: 0.92rem;
+  font-size: 0.88rem;
+  white-space: nowrap;
   transition: color 0.2s;
 }
 
@@ -84,14 +90,14 @@ body {
 
 .nav-links a.nav-cta {
   background: var(--accent);
-  padding: 7px 14px;
+  padding: 6px 12px;
   border-radius: 8px;
   font-weight: 600;
 }
 
 /* Hero */
 .hero {
-  padding: 76px 0 64px;
+  padding: 64px 0 56px;
 }
 
 .hero-grid {
@@ -113,7 +119,7 @@ body {
 }
 
 .hero h1 {
-  font-size: clamp(2.1rem, 4.5vw, 3.2rem);
+  font-size: clamp(2rem, 4.5vw, 3.2rem);
   line-height: 1.15;
   margin-bottom: 16px;
 }
@@ -152,7 +158,7 @@ body {
 
 .metric-value {
   display: block;
-  font-size: 1.7rem;
+  font-size: 1.55rem;
   color: var(--accent-hover);
   margin: 4px 0;
 }
@@ -172,7 +178,7 @@ body {
 
 /* Sections */
 .section {
-  padding: 72px 0;
+  padding: 68px 0;
 }
 
 .section-alt {
@@ -183,7 +189,7 @@ body {
 
 .section-head {
   max-width: 680px;
-  margin-bottom: 36px;
+  margin-bottom: 32px;
 }
 
 .eyebrow {
@@ -197,7 +203,7 @@ body {
 }
 
 .section-head h2 {
-  font-size: clamp(1.55rem, 3vw, 2.2rem);
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
   margin-bottom: 10px;
 }
 
@@ -386,7 +392,19 @@ body {
     grid-template-columns: 1fr;
   }
 
+  .nav-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 12px 0;
+  }
+
   .nav-links {
-    gap: 12px;
+    width: 100%;
+    gap: 10px 14px;
+  }
+
+  .nav-links a {
+    font-size: 0.84rem;
   }
 }
